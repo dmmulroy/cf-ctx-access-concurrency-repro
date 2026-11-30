@@ -3,7 +3,7 @@
 A Worker behind Cloudflare Access sometimes gets `ctx.access === undefined` for a request Access
 admitted (`Cf-Access-Jwt-Assertion` is present), when the Worker's script is slow to start and
 requests arrive concurrently. The full report, with results and what was ruled out, is in
-[`ISSUE.md`](ISSUE.md).
+[`ISSUE.md`](ISSUE.md), filed as [cloudflare/workerd#8997](https://github.com/cloudflare/workerd/issues/8997).
 
 | File | What it is |
 | --- | --- |
