@@ -1,0 +1,15 @@
+{
+  "name": "cf-ctx-access-concurrency-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "hammer": "node scripts/hammer.mjs",
+    "compare": "./scripts/compare.sh",
+    "setup-access": "./scripts/setup-access.sh",
+    "teardown-access": "./scripts/teardown-access.sh"
+  },
+  "devDependencies": {
+    "wrangler": "4.169.1"
+  }
+}
